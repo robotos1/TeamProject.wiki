@@ -1,6 +1,6 @@
 ### [Home](https://github.com/robotos1/TeamProject/wiki)
 * [📂 Team 6 Project Wiki](https://github.com/robotos1/TeamProject/wiki#-team-6-project-wiki)
-  * 01 소개(#소개)
+  * [01 소개](https://github.com/robotos1/TeamProject/wiki#01-%EC%86%8C%EA%B0%9C)
   * 02 팀원(#팀원)
 ### Category 2
 * [Document 2](https://github.com/robotos1/TeamProject.wiki.git)
