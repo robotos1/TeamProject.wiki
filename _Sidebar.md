@@ -1,6 +1,6 @@
 ### Home
-* [홈으로] (https://github.com/robotos1/TeamProject.wiki.git)
-* [Manual 1] (https://github.com/robotos1/TeamProject.wiki.git)
+* [홈으로] (https://github.com/robotos1/TeamProject.wiki)
+* [Manual 1] (https://github.com/robotos1/TeamProject.wiki)
 
 ### Category 2
 * [Document 2] (https://github.com/robotos1/TeamProject.wiki.git)
