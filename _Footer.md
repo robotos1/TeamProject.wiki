@@ -10,9 +10,13 @@
 🚩 변규호 https://github.com/gyu1123
 
 👷‍♂️ 김유영 https://github.com/kimyouyoung1/pla.git
+   
    김진성 https://github.com/Cheugeun/Cheugeun/
+   
    송이삭치운 https://github.com/SongISac
+   
    강태린 https://github.com/taerin821
+   
    박광현 https://github.com/Oakdol
 
 ## 03 
