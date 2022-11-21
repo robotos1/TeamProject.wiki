@@ -1,5 +1,5 @@
 ### Home
-* [Document 1] (https://github.com/robotos1/TeamProject.wiki.git)
+* [홈으로] (https://github.com/robotos1/TeamProject.wiki.git)
 * [Manual 1] (https://github.com/robotos1/TeamProject.wiki.git)
 
 ### Category 2
