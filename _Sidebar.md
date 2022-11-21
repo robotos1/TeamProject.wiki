@@ -1,4 +1,4 @@
-### Category 1
+### Home
 * [Document 1](https://github.com/robotos1/TeamProject.wiki.git)
 * [Manual 1](https://github.com/robotos1/TeamProject.wiki.git)
 
