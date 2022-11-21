@@ -1,5 +1,5 @@
 <h1><a href_"https://github.com/robotos1/TeamProject.wiki.git">Home</a></h1>
-* [📂 Team 6 Project Wiki](#📂 Team 6 Project Wiki)
+<h1> 
 * [Manual 1] (https://github.com/robotos1/TeamProject.wiki)
 
 ### Category 2
