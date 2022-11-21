@@ -1,4 +1,4 @@
-# 📂 Team 6 Project Wiki
+# 📂 Team 6 Project Wiki <a>
 ## 01 소개
 
 > 조별과제를 하기 위해 모인 공간
